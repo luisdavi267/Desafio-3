@@ -1,27 +1,69 @@
-<p align="center">LUÍS DAVI</p>
+LUÍS DAVI | DEVELOPER PORTFOLIO
 
 <p align="center">
-  <strong>WEB DEVELOPER · CREATIVE THINKER · TECH ENTHUSIAST</strong>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090F,50:5426A8,100:00D4FF&text=LUÍS%20DAVI&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=DEVELOPER%20%7C%20CREATIVE%20MIND%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=65&animation=fadeIn" width="100%" alt="Banner Luís Davi">
 </p><p align="center">
-  Desenvolvendo ideias, explorando tecnologias e transformando conhecimento em projetos reais.
+  <strong>Transformando ideias em experiências digitais.</strong>
+</p><p align="center">
+  Um espaço dedicado à tecnologia, criatividade e desenvolvimento.
+  Aqui você encontra meus projetos, habilidades, aprendizados e minha evolução como desenvolvedor.
 </p><p align="center">
   <a href="https://github.com/luisdavi267">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <a href="https://github.com/luisdavi267?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITÓRIOS-5426A8?style=for-the-badge&logo=git&logoColor=white">
+  </a>
 </p>---
 
-01. ABOUT THE PROJECT
+◈ 01. SOBRE O PROJETO
 
-Este portfólio foi desenvolvido para apresentar minha identidade como desenvolvedor, reunindo projetos, habilidades, certificados e experiências em um único ambiente digital.
+O Developer Portfolio é meu espaço pessoal na web, criado para apresentar minha identidade como desenvolvedor e reunir minhas principais experiências no mundo da programação.
 
-O objetivo é construir uma presença profissional na tecnologia, valorizando design, organização, criatividade e evolução constante.
+Mais do que um simples site, este projeto representa minha evolução, minha dedicação ao aprendizado e minha vontade de transformar conhecimento em soluções reais.
 
-02. PROJECT STRUCTURE
+Objetivos
 
-Portfolio/
+- Apresentar minha identidade profissional.
+- Compartilhar projetos e experiências.
+- Demonstrar minhas habilidades técnicas.
+- Organizar certificados e conquistas.
+- Construir uma presença digital profissional.
+
+---
+
+◈ 02. TECNOLOGIAS
+
+As tecnologias utilizadas na construção e no desenvolvimento deste projeto:
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Stack de tecnologias">
+</p>Tecnologia| Aplicação
+HTML5| Estrutura e organização
+CSS3| Estilização e responsividade
+JavaScript| Interatividade e funcionalidades
+Git| Controle de versão
+GitHub| Hospedagem e gerenciamento
+VS Code| Ambiente de desenvolvimento
+
+---
+
+◈ 03. FUNCIONALIDADES
+
+Recurso| Descrição
+Navegação| Acesso às diferentes seções do portfólio
+Responsividade| Adaptação para diferentes telas
+Projetos| Apresentação dos trabalhos desenvolvidos
+Certificados| Exibição de cursos e qualificações
+Animações| Transições e efeitos visuais
+Relógio digital| Exibição dinâmica das horas
+Interatividade| Recursos desenvolvidos com JavaScript
+
+---
+
+◈ 04. ARQUITETURA
+
+PORTFOLIO/
 │
 ├── index.html
 ├── sobre.html
@@ -32,58 +74,58 @@ Portfolio/
 ├── script.js
 │
 ├── img/
+│   └── arquivos de imagem
 │
 └── README.md
 
-03. TECHNOLOGIES
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</p>04. FEATURES
-
-Recurso| Descrição
-Navigation| Navegação entre páginas
-Responsive UI| Layout adaptável
-Projects| Apresentação de projetos
-Certificates| Galeria de certificados
-Animations| Efeitos e transições
-Digital Clock| Relógio dinâmico
-Interactivity| Funcionalidades JavaScript
-
-05. PAGES
+Organização das páginas
 
 - "index.html" — Apresentação inicial.
-- "sobre.html" — Perfil e trajetória.
-- "projetos.html" — Projetos desenvolvidos.
-- "certificados.html" — Certificados e conquistas.
+- "sobre.html" — Minha trajetória e meus objetivos.
+- "projetos.html" — Galeria de projetos.
+- "certificados.html" — Cursos e certificações.
+- "style.css" — Identidade visual do site.
+- "script.js" — Funcionalidades e interações.
 
-06. GETTING STARTED
+---
 
-Clone o repositório:
+◈ 05. EXECUÇÃO LOCAL
+
+Quer visualizar o projeto na sua máquina?
+
+1. Clone o repositório:
 
 git clone https://github.com/luisdavi267/SEU-REPOSITORIO.git
 
-Entre na pasta e abra "index.html" no navegador.
+2. Entre na pasta:
 
-07. GITHUB
+cd Portfolio
+
+3. Execute o projeto:
+
+Abra o arquivo "index.html" no navegador ou utilize a extensão Live Server no Visual Studio Code.
+
+---
+
+◈ 06. DESENVOLVEDOR
 
 <p align="center">
-  <a href="https://github.com/luisdavi267">
-    <img src="https://github-readme-stats.vercel.app/api?username=luisdavi267&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" height="165">
-  </a>
-  <a href="https://github.com/luisdavi267">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisdavi267&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" height="165">
-  </a>
-</p>08. DEVELOPER
-
-<p align="center">
-  <strong>LUÍS DAVI</strong>
-  <br>
+  <img src="https://github.com/luisdavi267.png" width="120" style="border-radius:50%;" alt="Foto de perfil do GitHub">
+</p><h3 align="center">LUÍS DAVI</h3><p align="center">
   Desenvolvedor em constante evolução.
-  <br><br>
-  <a href="https://github.com/luisdavi267">GITHUB PROFILE</a>
+</p><p align="center">
+  Acredito que cada projeto é uma oportunidade de aprender,
+  experimentar e desenvolver algo melhor.
+</p><p align="center">
+  <a href="https://github.com/luisdavi267">
+    <img src="https://img.shields.io/badge/MEU_GITHUB-5426A8?style=for-the-badge&logo=github&logoColor=white">
+  </a>
 </p>---
 
 <p align="center">
-  <sub>DESIGNED & DEVELOPED BY LUÍS DAVI · 2026</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5426A8,100:00D4FF&height=100&section=footer" width="100%">
+</p><p align="center">
+  <strong>CODE. CREATE. EVOLVE.</strong>
+  <br>
+  <sub>Desenvolvido por Luís Davi · 2026</sub>
 </p>
